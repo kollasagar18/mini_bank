@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block body %}
+  <h2>Create Account</h2>
+  <form method="post">
+    <div><label>Name</label><input name="name" required></div>
+    <div><label>Age</label><input name="age" type="number" required></div>
+    <div><label>Phone</label><input name="phone"></div>
+    <div><label>PIN</label><input name="pin" type="password" required></div>
+    <div><label>Account Type</label>
+      <select name="acct_type">
+        <option value="0">Zero balance</option>
+        <option value="savings">Savings (₹500 initial)</option>
+      </select>
+    </div>
+    <button type="submit">Create</button>
+  </form>
+{% endblock %}

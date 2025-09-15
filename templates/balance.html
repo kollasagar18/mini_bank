@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block body %}
+  <h2>Check Balance</h2>
+  <form method="post">
+    <div><label>Account Number</label><input name="account_number" required></div>
+    <div><label>Name</label><input name="name" required></div>
+    <div><label>PIN</label><input name="pin" type="password" required></div>
+    <button type="submit">Show Balance</button>
+  </form>
+{% endblock %}

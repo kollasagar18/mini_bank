@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mini Bank</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #74ebd5, #9face6);
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+        header {
+            background: #2c3e50;
+            color: white;
+            padding: 15px 0;
+            font-size: 22px;
+            font-weight: bold;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+        }
+        nav {
+            margin: 20px 0;
+        }
+        nav a {
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 18px;
+            font-weight: bold;
+            color: #2c3e50;
+            transition: 0.3s;
+        }
+        nav a:hover {
+            color: #e74c3c;
+        }
+        .container {
+            background: white;
+            width: 60%;
+            margin: 50px auto;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+        h1 {
+            color: #2c3e50;
+        }
+        p {
+            font-size: 18px;
+            color: #555;
+        }
+        .btn {
+            display: inline-block;
+            margin: 15px;
+            padding: 12px 25px;
+            font-size: 16px;
+            border-radius: 8px;
+            background: #3498db;
+            color: white;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+        .btn:hover {
+            background: #2980b9;
+        }
+    </style>
+</head>
+<body>
+    <header>💳 Mini Bank</header>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="/create">Create Account</a>
+        <a href="/deposit">Deposit</a>
+        <a href="/withdraw">Withdraw</a>
+        <a href="/balance">Check Balance</a>
+    </nav>
+
+    <div class="container">
+        <h1>Welcome to Mini Bank 🏦</h1>
+        <p>Manage your money easily with our simple banking system.</p>
+        <a href="/create" class="btn">➕ Create Account</a>
+        <a href="/deposit" class="btn">💰 Deposit</a>
+        <a href="/withdraw" class="btn">💸 Withdraw</a>
+        <a href="/balance" class="btn">📊 Check Balance</a>
+    </div>
+</body>
+</html>

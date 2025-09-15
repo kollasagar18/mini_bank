@@ -1,0 +1,5 @@
+{% extends "base.html" %}
+{% block body %}
+  <h2>Balance for {{ acct.name }} ({{ acct.account_number }})</h2>
+  <p>Current balance: ₹{{ acct.balance }}</p>
+{% endblock %}
